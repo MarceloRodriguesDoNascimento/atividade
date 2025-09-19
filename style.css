@@ -1,0 +1,23 @@
+
+input {border: 0px;
+    border-bottom: solid 1px }
+
+input:focus { border: solid 1px limegreen;
+    outline: none}
+
+input:hover { border: solid 1px red}
+
+*{ margin: 0;
+box-sizing: border-box;}
+
+body {display: flex;
+align-items: center;
+justify-content: center;}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: repeat(8,35px);
+    align-items: center;
+    justify-items: center;
+}
